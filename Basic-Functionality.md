@@ -10,3 +10,4 @@ Provides several basic number theory functions, all in namespace `ntlib`.
 | [`ntlib::gcd`<br>`ntlib::lcm`<br>`ntlib::extended_euclid`](https://github.com/pjungeblut/ntlib/wiki/(Extended)-Euclidean-Algorithm) | (Extended) Euclidean algorithm. |
 | [`ntlib::pow`](https://github.com/pjungeblut/ntlib/wiki/Exponentiation) | Exponentiation |
 | [`ntlib::ilog2`<br>`ntlib::isqrt`](https://github.com/pjungeblut/ntlib/wiki/Integer-Logarithm-and-Square-Roots) | Computes integer logarithm and square root. |
+| [`ntlib::factorial`](https://github.com/pjungeblut/ntlib/wiki/Factorial) | Computes the factorial. |
