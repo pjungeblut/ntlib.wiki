@@ -17,3 +17,6 @@ Test whether a number `n` is odd (1) or even (2).
 
 ## Return Value
 Whether `n` is odd (1) or even (2).
+
+## Runtime
+Constant.
