@@ -1,15 +1,8 @@
 Contained in header `base.hpp`.
 
-***
+Provides several basic number theory functions.
 
-# Parity: `is_odd` and `is_even`
-1. `template<typename T> [[nodiscard]] constexpr bool is_odd(T n) noexcept;`
-2. `template<typename T> [[nodiscard]] constexpr bool is_even(T n) noexcept;`
+| Functions | Description |
+| --- | --- |
+| [`ntlib::is_odd`<br>`ntlib::is_even`](https://github.com/pjungeblut/ntlib/wiki/Parity) | Check whether a number is odd or even. |
 
-Test whether a number `n` is odd (1) or even (2).
-
-## Parameters
-* `n` The number to be tested.
-
-## Return Value
-Whether `n` is odd (1) or even (2).
