@@ -8,3 +8,4 @@ Provides several basic number theory functions, all in namespace `ntlib`.
 | [`ntlib::abs`](https://github.com/pjungeblut/ntlib/wiki/Absolute-Value) | Computes the absolute value. |
 | [`ntlib::odd_part`](https://github.com/pjungeblut/ntlib/wiki/Odd-Part) | Compute odd and even part. |
 | [`ntlib::gcd`<br>`ntlib::lcm`<br>`ntlib::extended_euclid`](https://github.com/pjungeblut/ntlib/wiki/(Extended)-Euclidean-Algorithm) | (Extended) Euclidean algorithm. |
+| [`ntlib::pow`](https://github.com/pjungeblut/ntlib/wiki/Exponentiation) | Exponentiation |
