@@ -1,7 +1,7 @@
 Contained in header `binomial_coefficient.hpp`.
 
 Provides functions to compute the binomial coefficient `binom(n,k)`, possibly modulo some number `m`.
-Offers both one-shot functions to compute single values as well as functions to generate tables (i.e., Pascal's triangle).
+Offers both one-shot functions to compute single values and functions to generate tables (i.e., Pascal's triangle).
 
 | Function | Description |
 | --- | --- |
