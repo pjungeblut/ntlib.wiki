@@ -6,6 +6,7 @@ Provides several basic number theory functions, all in namespace `ntlib`.
 | --- | --- |
 | [`ntlib::is_odd`<br>`ntlib::is_even`](https://github.com/pjungeblut/ntlib/wiki/Parity) | Check whether a number is odd or even. |
 | [`ntlib::abs`](https://github.com/pjungeblut/ntlib/wiki/Absolute-Value) | Computes the absolute value. |
+| [`ntlib::sgn`](https://github.com/pjungeblut/ntlib/wiki/Sign-Function) | Signum function. |
 | [`ntlib::odd_part`](https://github.com/pjungeblut/ntlib/wiki/Odd-Part) | Compute odd and even part. |
 | [`ntlib::gcd`<br>`ntlib::lcm`<br>`ntlib::extended_euclid`](https://github.com/pjungeblut/ntlib/wiki/(Extended)-Euclidean-Algorithm) | (Extended) Euclidean algorithm. |
 | [`ntlib::pow`](https://github.com/pjungeblut/ntlib/wiki/Exponentiation) | Exponentiation |
