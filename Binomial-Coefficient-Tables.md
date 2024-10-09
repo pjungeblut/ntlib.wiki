@@ -2,38 +2,26 @@
 // (1)
 template<typename T>
 [[nodiscard]] constexpr
-T binom(T n, T k) noexcept;
+std::vector<std::vector<T>> binom_table(T N);
 
 // (2)
-template<typename T, typename S = std::make_signed_t<T>>
+template<typename T>
 [[nodiscard]] constexpr
-T mod_p_binom(T n, T k, T p) noexcept;
-
-// (3)
-template<typename T, typename S = std::make_signed_t<T>>
-[[nodiscard]] constexpr
-T mod_pp_binom(T n, T k, T p, T e);
+std::vector<std::vector<T>> mod_binom_table(T N, T m);
 ```
 
-Compute the binomial coefficient `binom(n,k)`, i.e., the number of `k`-element subsets of an `n`-element universe.
-Overloads (2) and (3) offer computation modulo a sufficiently large prime `p` (2) or a prime power `pp` (3).
+Computes all binomial coefficients `binom(i,j)` with `0 <= i,j <= N` for some `N`, possibly modulo some number `m` (2).
 
 # Parameters
-* `n`: The size of the universe.
-* `k`: The size of the subsets.
-* `p`:
-  * (2): The modulus, must be prime and fulfill `p > max(k, n-k)`.
-  * (3): The base of the prime power modulus `pp = p^e`.
-* `e` The exponent of the prime power modulus `pp = p^e`.
+* `N`: The dimensions of the table.
+* `m`: The modulus in (2).
 
 # Return Value
-* (1): `binom(n,k)`
-* (2): `binom(n,k) mod p`
-* (3): `binom(n,k) mod p^e`
+A two-dimensional `std::vector` of dimension `(N+1)` rows and columns.
+The element in row `i` and column `j` is the binomial coefficient `binom(i,j)`, possibly modulo `m` (2).
 
 # Runtime
-* (1): `O(k)`
-* (2)+(3): `O(n * log p)`
+* (1)+(2): `O(N^2)`
 
 # Note
-If type `T` is unsigned, then `S` must be a corresponding signed type.
+If the modulus is known at compile time, use `ntlib::mod_int` and overload (1) for cleaner and more efficient code.
