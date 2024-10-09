@@ -6,8 +6,11 @@ T abs(T n) noexcept;
 
 Computes the absolute value of a given number.
 
-## Parameters
+# Parameters
 * `n` The given number.
 
-## Return Value
+# Return Value
 The absolute value `|n|` of `n`.
+
+# Runtime
+`O(1)`
