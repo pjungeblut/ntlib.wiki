@@ -12,7 +12,7 @@ T mod_p_binom(T n, T k, T p) noexcept;
 // (3)
 template<typename T, typename S = std::make_signed_t<T>>
 [[nodiscard]] constexpr
-T mod_pp_binom(T n, T k, T p, T e) noexcept
+T mod_pp_binom(T n, T k, T p, T e);
 ```
 
 Compute the binomial coefficient `binom(n,k)`, i.e., the number of `k`-element subsets of an `n`-element universe.
