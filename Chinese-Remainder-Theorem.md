@@ -1,7 +1,7 @@
 Contained in header `chinese_remainder.hpp`.
 
 Implementation of the Chinese remainder theorem.
-Given a set of congruences `x = a_i mod m_i`, finds (if it exists) the unique `x` that satisfies all of them modulo `m = \Pi_i m_i`.
+Given a set of congruences `x = a_i mod m_i`, finds the unique `x` below `M = \Pi_i m_i` (if it exists) that simultaneously satisfies all congruences.
 
 All functions are in the namespace `ntlib`.
 
