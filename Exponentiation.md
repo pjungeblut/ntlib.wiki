@@ -6,17 +6,17 @@ A pow(A a, B b) noexcept;
 
 Computes the power `a^b`.
 
-## Parameters
+# Parameters
 * `a`: The base.
 * `b`: The exponent, non-negative.
 
 Parameters `a` and `b` must not both be zero.
 
-## Return Value
+# Return Value
 The power `a^b`.
 
-## Runtime
-`O(log b)`, assuming addition/multiplication on `a` takes constant time.
+# Runtime
+`O(log b)`.
 
 ## Note
 In the case that `b` is zero, the result of `a^b` is the value of the empty product, commonly assumed to be `1` (if `A` is a number type).
@@ -28,6 +28,6 @@ This is enforced by the concept `HasMultiplicativeNeutral` on template parameter
 ```cpp
 template<typename T>
 concept HasMultiplicativeNeutral = requires(T n) {
-    { get_multiplicative_neutral(n) } -> std::convertible_to<T>;
+  { get_multiplicative_neutral(n) } -> std::convertible_to<T>;
 }
 ```
