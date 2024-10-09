@@ -12,11 +12,11 @@ bool is_even(T n) noexcept;
 
 Test whether a number `n` is odd (1) or even (2).
 
-## Parameters
+# Parameters
 * `n` The number to be tested.
 
-## Return Value
+# Return Value
 Whether `n` is odd (1) or even (2).
 
-## Runtime
-Constant.
+# Runtime
+(1)+(2): `O(1)`
