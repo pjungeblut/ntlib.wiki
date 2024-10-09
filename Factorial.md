@@ -6,11 +6,11 @@ T factorial(T n) noexcept;
 
 Computes the factorial `n! = 1*2*...*n` of a given number `n`.
 
-## Parameters
+# Parameters
 * `n` The given number.
 
-## Return Value
+# Return Value
 The factorial `n!`.
 
-## Runtime
+# Runtime
 `O(n)`
