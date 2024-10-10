@@ -1,3 +1,4 @@
-[**Documentation**](https://github.com/pjungeblut/ntlib/wiki/Documentation)
-* [`base.hpp`](https://github.com/pjungeblut/ntlib/wiki/Basic-Functionality)
-* [`binomial_coefficient.hpp`](https://github.com/pjungeblut/ntlib/wiki/Binomial-Coefficients)
+[**Documentation**](Documentation)
+* [`base.hpp`](Basic-Functionality)
+* [`binomial_coefficient.hpp`](Binomial-Coefficients)
+* [`chinese_remainder.hpp`](Chinese-Remainder-Theorem)
