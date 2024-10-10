@@ -1,10 +1,11 @@
 Contained in header `chinese_remainder.hpp`.
 
 Implementation of the Chinese remainder theorem.
-Given a set of congruences `x = a_i mod m_i`, finds the unique `x` below `M = \Pi_i m_i` (if it exists) that simultaneously satisfies all congruences.
+Given a set of congruences $x = a_i \mod m_i$, finds an $x$ that satisfies all congruences simultaneously (if it exists).
 
 All functions are in the namespace `ntlib`.
 
 | Function | Description |
 | --- | --- |
-| [`ntlib::crt_coprime`](Coprime-Moduli-Chinese-Remainder) | For pairwise coprime moduli `m_i`. |
+| [`ntlib::crt_coprime`](Coprime-Moduli-Chinese-Remainder) | For pairwise coprime moduli $m_i$. |
+| [`ntlib::crt`](General-Chinese-Remainder) | For general (non-coprime) moduli $m_i$. |
