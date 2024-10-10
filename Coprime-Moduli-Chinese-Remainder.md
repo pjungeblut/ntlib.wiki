@@ -1,29 +1,22 @@
 ```cpp
-template<typename T>
-struct crt_congruence {
-  T a;
-  T m;
-};
-
 template<typename T, typename S = std::make_signed_t<T>>
 [[nodiscard]] constexpr
 crt_congruence<T> crt_coprime(const std::vector<crt_congruence<T>> &congurences) noexcept;
 ```
 
-The struct `crt_congruence` represents a single congruence $x = a \mod m$.
-
-Given several such congruences, let $M = \Pi_i m_i$.
+Given $n$ congruences, let $M = \Pi_i m_i$.
 If all $m_i$ are pairwise coprime, then there is exists a unique solution $x \in [0,M)$ that simultaneously satisfies all congruences.
 
 # Parameters
-* `congruences`: Vector containing all congruences.
-  Each congruence is an element of type `crt_congruence` and encodes that $x = a \mod m$.
+* `congruences`: Vector containing $n$ congruences.
+  Each congruence is an element of type `crt_congruence`.
+  The $i$-th congruence encodes that $x = a_i \mod m_i$.
 
 # Return Value
-A `crt_congruence` containing `a` and `M`, such that $x = a \mod m$.
+A `crt_congruence<T>` containing `a` and `m`, such that $x = a \mod M$ (with $M = m$).
 
 # Runtime
-* $O(n \cdot \log(M))$ for $n$ congruences.
+* $O(n \cdot \log(M))$.
 
 # Note
 * If type `T` is unsigned, then `S` must be a corresponding signed type.
