@@ -7,8 +7,7 @@ struct crt_congruence {
 
 template<typename T, typename S = std::make_signed_t<T>>
 [[nodiscard]] constexpr
-crt_congruence<T> crt_coprime(
-    const std::vector<crt_congruence<T>> &congurences) noexcept;
+crt_congruence<T> crt_coprime(const std::vector<crt_congruence<T>> &congurences) noexcept;
 ```
 
 The struct `crt_congruence` represents a single congruence $x = a \mod m$.
