@@ -1,5 +1,14 @@
-NTLib provides the following header files:
+NTLib provides functionality from several different subfields of number theory.
+
+# Basic functionality.
 * [`base.hpp`](Basic-Functionality): Basic functionality including `gcd()`, `lcm()` and other commonly used number theory primitives.
+
+# Prime Numbers
+* [`lucas_sequence.hpp`](Lucas-Sequence): Generate terms of Lucas sequences.
+* [`prime_decomposition.hpp`](Prime-Decomposition): Decompose a number into its prime factors.
+
+# Combinatorics
 * [`binomial_coefficient.hpp`](Binomial-Coefficients): Functions to compute binomial coefficients, possibly modulo some number.
+
+# Miscellaneous
 * [`chinese_remainder.hpp`](Chinese-Remainder-Theorem): Solve simultaneous congruences.
-* [`prime_decomposition.hpp`](Prime-Decomposition): Decompose a number into its prime factos.
