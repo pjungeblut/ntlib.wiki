@@ -2,3 +2,4 @@
 * [`base.hpp`](Basic-Functionality)
 * [`binomial_coefficient.hpp`](Binomial-Coefficients)
 * [`chinese_remainder.hpp`](Chinese-Remainder-Theorem)
+* [`prime_decomposition.hpp`](Prime-Decomposition)
