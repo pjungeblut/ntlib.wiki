@@ -5,7 +5,6 @@ NTLib provides functionality from several different subfields of number theory.
 
 # Prime Numbers and Divisors
 * [`divisors.hpp`](Divisors): Count and enumerate divisors. Compute divisor function.
-* [`lucas_sequence.hpp`](Lucas-Sequence): Generate terms of Lucas sequences.
 * [`prime_decomposition.hpp`](Prime-Decomposition): Decompose a number into its prime factors.
 
 # Combinatorics
@@ -13,3 +12,4 @@ NTLib provides functionality from several different subfields of number theory.
 
 # Miscellaneous
 * [`chinese_remainder.hpp`](Chinese-Remainder-Theorem): Solve simultaneous congruences.
+* [`lucas_sequence.hpp`](Lucas-Sequence): Generate terms of Lucas sequences.
