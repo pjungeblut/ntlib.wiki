@@ -1,15 +1,16 @@
 NTLib provides functionality from several different subfields of number theory.
 
 # Basic functionality.
-* [`base.hpp`](Basic-Functionality): Basic functionality including `gcd()`, `lcm()` and other commonly used number theory primitives.
+* [`base`](Basic-Functionality): Basic functionality including `gcd()`, `lcm()` and other commonly used number theory primitives.
 
 # Prime Numbers and Divisors
-* [`divisors.hpp`](Divisors): Count and enumerate divisors. Compute divisor function.
-* [`prime_decomposition.hpp`](Prime-Decomposition): Decompose a number into its prime factors.
+* [`divisors`](Divisors): Count and enumerate divisors. Compute divisor function.
+* [`prime_decomposition`](Prime-Decomposition): Decompose a number into its prime factors.
 
 # Combinatorics
-* [`binomial_coefficient.hpp`](Binomial-Coefficients): Functions to compute binomial coefficients, possibly modulo some number.
+* [`binomial_coefficient`](Binomial-Coefficients): Functions to compute binomial coefficients, possibly modulo some number.
+* [`polygonal_number`](Polygonal-Numbers): Compute polygonal and polyhedral numbers.
 
 # Miscellaneous
-* [`chinese_remainder.hpp`](Chinese-Remainder-Theorem): Solve simultaneous congruences.
-* [`lucas_sequence.hpp`](Lucas-Sequence): Generate terms of Lucas sequences.
+* [`chinese_remainder`](Chinese-Remainder-Theorem): Solve simultaneous congruences.
+* [`lucas_sequence`](Lucas-Sequence): Generate terms of Lucas sequences.
