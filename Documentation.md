@@ -9,7 +9,7 @@ NTLib provides functionality from several different subfields of number theory.
 
 # Combinatorics
 * [`binomial_coefficient`](Binomial-Coefficients): Functions to compute binomial coefficients, possibly modulo some number.
-* [`polygonal_number`](Polygonal-Numbers): Compute polygonal and polyhedral numbers.
+* [`figurate_number`](Module:-figurate_number): Compute figurate numbers, i.e., triangle numbers.
 
 # Miscellaneous
 * [`chinese_remainder`](Chinese-Remainder-Theorem): Solve simultaneous congruences.
