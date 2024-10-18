@@ -40,7 +40,7 @@ template<typename T>
 T decagonal_number(T n) noexcept;
 ```
 
-Computes the polygonal numbers for polygons from $3$ (1) to $10$ (8) edges.
+Compute the $n$-th polygonal number for polygons from three (1) to ten (8) sides.
 
 # Parameters
 * `n` Which polygonal number to compute.
