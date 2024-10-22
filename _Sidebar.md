@@ -4,7 +4,7 @@
 * [`base`](Module-base)
 
 ## Prime Numbers and Divisors
-* [`divisors`](Module_divisors)
+* [`divisors`](Module-divisors)
 * [`prime_decomposition`](Module-prime_decomposition)
 
 ## Combinatorics
