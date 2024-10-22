@@ -9,6 +9,7 @@
 
 ## Combinatorics
 * [`binomial_coefficient.hpp`](Binomial-Coefficients)
+* [`figurate_number`](Figurate-Numbers)
 
 ## Miscellaneous 
 * [`chinese_remainder.hpp`](Chinese-Remainder-Theorem)
