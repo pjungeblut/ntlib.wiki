@@ -1,9 +1,5 @@
-Contained in header `prime_decomposition.hpp`.
-
 Decompose a given number $n$ into its prime factorization $n = p_1^{e_1} \cdot \ldots \cdot p_k^{e_k}$.
-Here, $p_1, \ldots, p_n$ are prime numbers.
-
-All functions are in the namespace `ntlib`.
+Here, $p_1, \ldots, p_k$ are prime numbers.
 
 | | Description |
 | --- | --- |
