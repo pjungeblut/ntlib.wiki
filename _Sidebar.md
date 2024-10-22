@@ -1,16 +1,16 @@
 # [**Documentation**](Documentation)
 
 ## Basic Functionality
-* [`base.hpp`](Basic-Functionality)
+* [`base`](Module-base)
 
 ## Prime Numbers and Divisors
-* [`divisors.hpp`](Divisors)
-* [`prime_decomposition.hpp`](Prime-Decomposition)
+* [`divisors`](Module_divisors)
+* [`prime_decomposition`](Module-prime_decomposition)
 
 ## Combinatorics
-* [`binomial_coefficient.hpp`](Binomial-Coefficients)
+* [`binomial_coefficient`](Module-binomial_coefficients)
 * [`figurate_number`](Module-figurate_number)
 
 ## Miscellaneous 
-* [`chinese_remainder.hpp`](Chinese-Remainder-Theorem)
-* [`lucas_sequence.hpp`](Lucas-Sequence)
+* [`chinese_remainder`](Module-chinese_remainder)
+* [`lucas_sequence`](Module-lucas_sequence)
