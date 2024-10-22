@@ -1,6 +1,4 @@
-Contained in header `divisors.hpp`.
-
-All functions are in the namespace `ntlib`.
+Provides function templates to compute, count and enumerate divisors of a given number.
 
 | | Description |
 | --- | --- |
