@@ -1,22 +1,17 @@
 ```cpp
-// (1)
 template<typename T>
 [[nodiscard]] constexpr
-T tetrahedral_number(T n) noexcept;
-
-// (2)
-template<typename T>
-[[nodiscard]] constexpr
-T square_pyramidal_number(T n) noexcept;
+T k_gonal_pyramidal_number(T k, T n) noexcept;
 ```
 
-Computes the $n$-th pyramidal number with a trianglular base (1) or square base (2).edges.
+Computes the $n$-th $k$-gonal pyramidal number.
 
 # Parameters
+* `k` The number of sides of the polygonal base.
 * `n` Which pyramidal number to compute.
 
 # Return Value
-(1)-(2): The $n$-th pyramidal number of the requested kind.
+The $n$-th $k$-gonal pyramidal number.
 
 # Runtime
-(1)-(2): $O(1)$
+$O(1)$
