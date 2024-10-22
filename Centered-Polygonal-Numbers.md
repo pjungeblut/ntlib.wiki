@@ -1,17 +1,17 @@
 ```cpp
-// (1)
 template<typename T>
 [[nodiscard]] constexpr
-T centered_square_number(T n) noexcept;
+T centered_k_gonal_number(T k, T n) noexcept;
 ```
 
-Compute $n$-th centered polygonal numbers for polygons from four (1) to four (1) sides.
+Compute $n$-th centered $k$-gonal number.
 
 # Parameters
-* `n` Which polygonal number to compute.
+* `k` Number of sides of the polygon.
+* `n` Which centered $k$-gonal number to compute.
 
 # Return Value
-(1)-(1): The $n$-th centered polygonal number of the requested kind.
+The $n$-th centered $k$-gonal number.
 
 # Runtime
-(1)-(1): $O(1)$
+$O(1)$
