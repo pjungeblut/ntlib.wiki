@@ -1,9 +1,5 @@
-Contained in header `chinese_remainder.hpp`.
-
-Implementation of the Chinese remainder theorem.
+Function templates to solve systems of simultaneous congruences using the Chinese remainder theorem.
 Given a set of $n$ congruences $x = a_i \mod m_i$, finds an $x$ that satisfies all congruences simultaneously (if it exists).
-
-All functions are in the namespace `ntlib`.
 
 | | Description |
 | --- | --- |
