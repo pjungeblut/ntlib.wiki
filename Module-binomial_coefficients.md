@@ -1,9 +1,5 @@
-Contained in header `binomial_coefficient.hpp`.
-
-Provides functions to compute the binomial coefficient `binom(n,k)`, possibly modulo some number `m`.
-Offers both one-shot functions to compute single values and functions to generate tables (i.e., Pascal's triangle).
-
-All functions are in the namespace `ntlib`.
+Provides function templates to compute the binomial coefficient `binom(n,k)`, possibly modulo some number `m`.
+Offers both, one-shot function templates to compute single values, and function templates to generate tables (i.e., Pascal's triangle).
 
 | Function | Description |
 | --- | --- |
