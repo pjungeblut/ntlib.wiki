@@ -20,7 +20,7 @@ template<typename T>
 T icosahedral_number(T n) noexcept;
 ```
 
-Compute the $n$-th centered polyhedral number for cubes (1) octahedrons (2), dodecahedrons (3) and icosahedrons (4).
+Compute the $n$-th centered polyhedral number for cubes (1), octahedrons (2), dodecahedrons (3) and icosahedrons (4).
 
 # Parameters
 * `n` Which polyhedral number to compute.
