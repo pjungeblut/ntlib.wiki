@@ -1,6 +1,4 @@
-Contained in header `base.hpp`.
-
-Provides several basic number theory functions, all in namespace `ntlib`.
+Provides function templates for several basic number theory functions.
 
 | Functions | Description |
 | --- | --- |
