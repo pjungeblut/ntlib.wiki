@@ -10,7 +10,7 @@ template<typename T>
 T euler_totient(const std::vector<prime_power<T>> &factors);
 ```
 
-Computes Euler's totient function $\phi(n)$ for a single integer $n$, i.e., the number of integers up to $n$ coprime to $n$.
+Computes Euler's totient function $\phi(n)$ for a single integer $n$.
 The integer $n$ can either be given directly (1) or by its [prime decomposition](Prime-Decomposition) (2).
 
 # Parameters
