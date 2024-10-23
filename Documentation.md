@@ -6,6 +6,7 @@ All functionality is provided as C++20 modules.
 * [`base`](Module-base): Basic functionality including `gcd()`, `lcm()` and other commonly used number theory primitives.
 
 # Prime Numbers and Divisors
+* [`euler_totient`](Module-euler_totient): Compute Euler's totient function $\phi(n)$.
 * [`divisors`](Module-divisors): Count and enumerate divisors. Compute divisor function.
 * [`prime_decomposition`](Module-prime_decomposition): Decompose a number into its prime factors.
 
