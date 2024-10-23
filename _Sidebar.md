@@ -4,6 +4,7 @@
 * [`base`](Module-base)
 
 ## Prime Numbers and Divisors
+* [`euler_totient`](Module-euler_totient)
 * [`divisors`](Module-divisors)
 * [`prime_decomposition`](Module-prime_decomposition)
 
