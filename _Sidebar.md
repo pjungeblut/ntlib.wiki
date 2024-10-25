@@ -11,6 +11,7 @@
 ## Combinatorics
 * [`binomial_coefficient`](Module-binomial_coefficients)
 * [`figurate_number`](Module-figurate_number)
+* [`turan_number`](Module-turan_number)
 
 ## Miscellaneous 
 * [`chinese_remainder`](Module-chinese_remainder)
