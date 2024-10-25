@@ -13,6 +13,7 @@ All functionality is provided as C++20 modules.
 # Combinatorics
 * [`binomial_coefficient`](Module-binomial_coefficients): Functions to compute binomial coefficients, possibly modulo some number.
 * [`figurate_number`](Module-figurate_number): Compute figurate numbers, i.e., triangle numbers.
+* [`turan_number`](Module-turan_number): Compute Turan numbers.
 
 # Miscellaneous
 * [`chinese_remainder`](Module-chinese_remainder): Solve simultaneous congruences.
